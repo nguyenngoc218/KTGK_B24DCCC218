@@ -1,0 +1,48 @@
+import {Post} from "./post";
+export const duLieuDauVao: Post[]=[
+    {
+        id:"1",
+        title: "Khám phá ẩm thực ba miền",
+        author: 'Nguyễn Văn A',
+        thumbnail:"https://bunkhophuonganh.com/wp-content/uploads/2023/01/am-thuc-ba-mien.jpg",
+        content: "Các món ăn địa phương nổi tiếng ",
+        category:"Ẩm thực",
+        date:"22/10/2025",
+    },
+    {
+        id:"2",
+        title: "Khám phá Hà Nội",
+        author: 'Nguyễn Văn B',
+        thumbnail:"https://cellphones.com.vn/sforum/wp-content/uploads/2024/01/dia-diem-du-lich-o-ha-noi-1.jpg",
+        content: "Hà Nội là điểm đến lý tưởng để thăm quan các công trình kiến trúc, bảo tàng",
+        category:"Du lịch",
+        date:"22/10/2025",
+    },
+    {
+        id:"3",
+        title: "Typescript",
+        author: 'Nguyễn Văn C',
+        thumbnail:"https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/2023_12_1_638370571909767716_typescript-1-1.jpg",
+        content: "Cách sử dụng Typescript trong lập trình Web",
+        category:"Công nghệ",
+        date:"22/10/2025",
+    },
+    {
+        id:"4",
+        title: "Mỹ phẩm",
+        author: 'Nguyễn Văn D',
+        thumbnail:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHrhwhThQfY7bUT4erJC108IlqUxHmlqeKXg&s",
+        content: "Các thương hiệu mỹ phẩm nên dùng",
+        category:"Làm đẹp",  
+        date:"22/10/2025",      
+    },
+    {
+        id:"5",
+        title: "Nghiên cứu giống cây trồng mới",
+        author: 'Nguyễn Văn E',
+        thumbnail:"https://fcri.com.vn/wp-content/uploads/2023/02/nong-nghiep-sinh-hoc-20210330145854933-1708-20230202-647-173724.jpeg",
+        content: "Các loại giống cây trồng được lại tạo mới ",
+        category:"Khoa học",
+        date:"22/10/2025",
+    },
+];
